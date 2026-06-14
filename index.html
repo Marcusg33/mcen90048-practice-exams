@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCEN90048 &mdash; AI for Engineers: Practice Exams 2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px; line-height: 1.7; color: #1a1a1a; background: #fff;
+    max-width: 780px; margin: 0 auto; padding: 48px 32px 80px;
+  }
+  h1 { font-size: 1.5rem; font-weight: bold; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; margin-bottom: 8px; }
+  .subtitle { font-size: 0.9rem; color: #555; margin-bottom: 36px; }
+  h2 { font-size: 1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; margin: 36px 0 12px; color: #1a1a1a; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 28px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 10px 1.4em; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ccc; margin: 40px 0; }
+  .question { margin-bottom: 8px; }
+  .q-number { font-size: 1.15rem; font-weight: bold; margin-bottom: 4px; }
+  .q-topic { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-bottom: 14px; }
+  .difficulty { font-size: 0.8rem; font-style: italic; color: #888; }
+  .subquestion { margin-bottom: 10px; padding-left: 1em; border-left: 3px solid #ddd; }
+  details { margin-top: 18px; border: 1px solid #d0d0d0; border-radius: 4px; }
+  summary { cursor: pointer; padding: 8px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #444; user-select: none; background: #f7f7f7; border-radius: 4px; }
+  summary:hover { background: #efefef; }
+  .answer-body { padding: 14px 18px; font-size: 0.95rem; border-top: 1px solid #d0d0d0; }
+  .answer-body p { margin-bottom: 10px; }
+  .answer-body ol, .answer-body ul { margin: 8px 0 10px 1.4em; }
+  .answer-body li { margin-bottom: 6px; }
+  pre { background: #f4f4f4; border: 1px solid #ddd; border-radius: 3px; padding: 14px 16px; font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; line-height: 1.5; overflow-x: auto; margin: 12px 0; white-space: pre; }
+  code { font-family: 'Courier New', Courier, monospace; font-size: 0.88em; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.9rem; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  .fig { border: 1px solid #ddd; border-radius: 4px; padding: 14px; margin: 14px 0; background: #fcfcfc; text-align: center; }
+  .fig svg { max-width: 100%; height: auto; }
+  .fig-cap { font-size: 0.8rem; color: #777; font-style: italic; margin-top: 8px; }
+  .nav { font-size: 0.85rem; margin-bottom: 24px; }
+  .nav a { color: #1a1a1a; }
+  @media (max-width: 600px) { body { padding: 24px 16px 60px; } }
+</style>
+</head>
+<body>
+<h1>MCEN90048 &mdash; AI for Engineers: Practice Exams 2026</h1>
+<p class="subtitle">Four practice papers with worked sample answers &middot; for self-study only</p>
+
+<h2>Instructions</h2>
+<p>This is a practice test for the final exam. It has the same <em>structure</em> as the real paper, but these questions, answers, and difficulty labels are for practice only. The real exam will omit labels/answers and use different questions. You may attempt it multiple times.</p>
+<p><strong>Difficulty levels:</strong></p>
+<ul>
+  <li><strong>Easy</strong> – Basic understanding of topics and technical terms, covered in lecture slides or tutorials.</li>
+  <li><strong>Average</strong> – Clear understanding; you need to know details of and rationale behind algorithms or methods.</li>
+  <li><strong>Challenging</strong> – In-depth understanding; you need to know merits, drawbacks, and how to select or combine methods.</li>
+</ul>
+<p><strong>Question types:</strong></p>
+<ul>
+  <li><strong>Multiple-choice</strong> – Not included here; see the quizzes for examples.</li>
+  <li><strong>Structured answers</strong> – Write sentences or paragraphs; may require equations, lists, figures, or tables.</li>
+  <li><strong>Coding</strong> – A code snippet is provided with errors; find and correct them.</li>
+</ul>
+<hr>
+
+<h2>About these practice exams</h2>
+<p>Four practice exams for <strong>MCEN90048 &mdash; Artificial Intelligence for Engineers</strong>, each following the structure of the official practice test: <strong>8 questions, 180 minutes</strong>, mixing structured-answer questions (with sample answers and difficulty labels) and one coding question. The real exam will not show labels or answers, and the questions will differ.</p>
+<p>Every question is drawn from material covered in the examinable lecture slides or the workshops; non-examinable appendix content has been avoided. Click a sample-answer box to reveal the worked solution.</p>
+
+<h2>The exams</h2>
+<table>
+  <tr><th>Exam</th><th>Emphasis (all cover the full structure)</th></tr>
+  <tr><td><a href="exam_a.html"><strong>Practice Exam A</strong></a></td><td>RNN/LSTM &middot; VAE &amp; GAN forward pass &middot; depth-wise separable conv counting &middot; regularization &middot; backprop &amp; gradient descent &middot; Transformers + GNN message passing &middot; CNN training-loop debugging</td></tr>
+  <tr><td><a href="exam_b.html"><strong>Practice Exam B</strong></a></td><td>Convolution arithmetic &amp; transposed conv &middot; GAN training &middot; NAS-cell parameter counting &middot; probability / MLE vs MAP &middot; activations &amp; initialisation &middot; RL + PINN &middot; VAE debugging</td></tr>
+  <tr><td><a href="exam_c.html"><strong>Practice Exam C</strong></a></td><td>Markov &rarr; GRU &middot; generative-model taxonomy &middot; convolution fill-in-the-blanks &amp; receptive field &middot; transfer/distillation/adversarial &middot; optimizers &amp; LR schedules &middot; GCN aggregation &middot; attention debugging</td></tr>
+  <tr><td><a href="exam_d.html"><strong>Practice Exam D</strong></a></td><td>ResNet/DenseNet &amp; the ODE view &middot; combining VAE+GAN / CycleGAN &middot; mixed size &amp; parameter counting &middot; MAP &amp; the Bayesian view &middot; perceptron &amp; loss functions &middot; PINN + RL + GNN &middot; ResNet-block debugging</td></tr>
+</table>
+
+<h2>Topic coverage map</h2>
+<p>Across the four papers the following examinable areas are exercised:</p>
+<ul>
+  <li>Neural-network basics: perceptron, MLP, universal approximation, activations, loss functions (cross-entropy, hinge).</li>
+  <li>Training: forward/backprop, gradient descent, SGD/mini-batch, momentum/Adam, learning-rate schedules, Newton vs first-order, vanishing/exploding gradients, initialisation.</li>
+  <li>Regularization: weight decay, dropout, early stopping, data augmentation, batch normalization, label smoothing, transfer learning, knowledge distillation, adversarial learning, predictive/context learning; the MAP/Bayesian view.</li>
+  <li>Probability: prior/likelihood/posterior, KL divergence, MLE vs MAP.</li>
+  <li>CNNs: convolution arithmetic &amp; padding, dilation, receptive fields, pooling, transposed convolution, periodic shuffling, depth-wise separable convolution, residual/ResNet/DenseNet, NAS-style parameter counting.</li>
+  <li>RNNs: Markov chains, hidden states, BPTT, LSTM &amp; GRU gates, gradient flow.</li>
+  <li>Generative models: taxonomy, autoencoders, VAEs (ELBO, reparameterization), GANs (loss, applications), combinations.</li>
+  <li>Transformers: self-attention, Q/K/V, scaled dot-product, parallelism vs recurrence.</li>
+  <li>GNNs: why CNN/RNN fail on graphs, message passing (aggregate/update), GCN, over-smoothing/over-squashing.</li>
+  <li>Reinforcement learning and physics-informed neural networks.</li>
+  <li>PyTorch coding/debugging: training loops, VAE, attention, ResNet blocks.</li>
+</ul>
+
+</body>
+</html>

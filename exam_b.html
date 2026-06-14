@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCEN90048 Practice Exam B &mdash; Final Exam 2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px; line-height: 1.7; color: #1a1a1a; background: #fff;
+    max-width: 780px; margin: 0 auto; padding: 48px 32px 80px;
+  }
+  h1 { font-size: 1.5rem; font-weight: bold; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; margin-bottom: 8px; }
+  .subtitle { font-size: 0.9rem; color: #555; margin-bottom: 36px; }
+  h2 { font-size: 1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; margin: 36px 0 12px; color: #1a1a1a; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 28px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 10px 1.4em; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ccc; margin: 40px 0; }
+  .question { margin-bottom: 8px; }
+  .q-number { font-size: 1.15rem; font-weight: bold; margin-bottom: 4px; }
+  .q-topic { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-bottom: 14px; }
+  .difficulty { font-size: 0.8rem; font-style: italic; color: #888; }
+  .subquestion { margin-bottom: 10px; padding-left: 1em; border-left: 3px solid #ddd; }
+  details { margin-top: 18px; border: 1px solid #d0d0d0; border-radius: 4px; }
+  summary { cursor: pointer; padding: 8px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #444; user-select: none; background: #f7f7f7; border-radius: 4px; }
+  summary:hover { background: #efefef; }
+  .answer-body { padding: 14px 18px; font-size: 0.95rem; border-top: 1px solid #d0d0d0; }
+  .answer-body p { margin-bottom: 10px; }
+  .answer-body ol, .answer-body ul { margin: 8px 0 10px 1.4em; }
+  .answer-body li { margin-bottom: 6px; }
+  pre { background: #f4f4f4; border: 1px solid #ddd; border-radius: 3px; padding: 14px 16px; font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; line-height: 1.5; overflow-x: auto; margin: 12px 0; white-space: pre; }
+  code { font-family: 'Courier New', Courier, monospace; font-size: 0.88em; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.9rem; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  .fig { border: 1px solid #ddd; border-radius: 4px; padding: 14px; margin: 14px 0; background: #fcfcfc; text-align: center; }
+  .fig svg { max-width: 100%; height: auto; }
+  .fig-cap { font-size: 0.8rem; color: #777; font-style: italic; margin-top: 8px; }
+  .nav { font-size: 0.85rem; margin-bottom: 24px; }
+  .nav a { color: #1a1a1a; }
+  @media (max-width: 600px) { body { padding: 24px 16px 60px; } }
+</style>
+</head>
+<body>
+<p class="nav"><a href="index.html">&larr; All practice exams</a></p><h1>MCEN90048 Practice Exam B &mdash; Final Exam 2026</h1>
+<p class="subtitle">Artificial Intelligence for Engineers &nbsp;&middot;&nbsp; 8 Questions &nbsp;&middot;&nbsp; 180 minutes &nbsp;&middot;&nbsp; This submission will not be graded.</p>
+
+<h2>Instructions</h2>
+<p>This is a practice test for the final exam. It has the same <em>structure</em> as the real paper, but these questions, answers, and difficulty labels are for practice only. The real exam will omit labels/answers and use different questions. You may attempt it multiple times.</p>
+<p><strong>Difficulty levels:</strong></p>
+<ul>
+  <li><strong>Easy</strong> – Basic understanding of topics and technical terms, covered in lecture slides or tutorials.</li>
+  <li><strong>Average</strong> – Clear understanding; you need to know details of and rationale behind algorithms or methods.</li>
+  <li><strong>Challenging</strong> – In-depth understanding; you need to know merits, drawbacks, and how to select or combine methods.</li>
+</ul>
+<p><strong>Question types:</strong></p>
+<ul>
+  <li><strong>Multiple-choice</strong> – Not included here; see the quizzes for examples.</li>
+  <li><strong>Structured answers</strong> – Write sentences or paragraphs; may require equations, lists, figures, or tables.</li>
+  <li><strong>Coding</strong> – A code snippet is provided with errors; find and correct them.</li>
+</ul>
+<hr>
+<div class="question">
+  <p class="q-number">Question 1</p>
+  <p class="q-topic">Convolutional Neural Networks</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> For a regular convolution, give the formula for the output height $H'$ in terms of input height $H$, kernel height $h$, total padding $P$, and stride $S$. Then compute $H'$ for $H=32$, $h=5$, $P=2$, $S=2$.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> What does SAME padding mean, and for a $3\times3$ kernel with stride $1$ how much padding achieves it?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Richard wants to upscale a $128\times128$ feature map to $256\times256$. Name three layers/operations that can perform up-sampling, and say which one is <em>not</em> suitable for up-sampling.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> A transposed convolution is used for $2\times$ up-sampling with kernel $h=w=4$, stride $S=2$, padding $1$ on a $64\times64$ input. (a) What is the output spatial size? (b) Is a transposed convolution the mathematical inverse of a convolution? (c) Where in a network is it typically used?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> $H' = \left\lfloor \dfrac{H + P - h}{S} \right\rfloor + 1$. For $H=32, h=5, P=2, S=2$: $\lfloor (32+2-5)/2 \rfloor + 1 = \lfloor 14.5 \rfloor + 1 = 15$.</p>
+  <p><strong>2.</strong> SAME padding adds padding on all sides so the output spatial size equals the input size (for stride 1). For a $3\times3$ kernel, stride 1, that requires total padding $2$, i.e. 1 pixel on each side.</p>
+  <p><strong>3.</strong> Up-sampling can be done with a <strong>transposed (fractionally-strided) convolution</strong>, <strong>bicubic/bilinear interpolation</strong>, or a <strong>periodic-shuffling (pixel-shuffle / depth-to-space)</strong> layer. <strong>Max-pooling is not suitable</strong> &mdash; it is a down-sampling operation.</p>
+  <p><strong>4.</strong> (a) With these parameters the output is $2\times64 = 128$, i.e. $128\times128$ (a transposed conv with $k=4$, $S=2$, $P=1$ doubles spatial size). (b) No &mdash; it is <em>not</em> the mathematical inverse of convolution; it reuses the transpose of the convolution matrix $\mathcal{D}^\top$ (the adjoint, tied to the gradient of the forward convolution) to map to a larger output, recovering shape but not the original values. (c) Typically in the decoder/up-sampling path, e.g. the decoding layers of a convolutional autoencoder or a generator, to project feature maps to higher resolution.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 2</p>
+  <p class="q-topic">Variational Autoencoders and Generative Adversarial Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="13">
+  <defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <text x="120" y="20" font-weight="bold">VAE</text>
+  <rect x="40"  y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="58" y="70">Encoder</text>
+  <rect x="190" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="206" y="70">Decoder</text>
+  <text x="20"  y="70">x</text><text x="140" y="70">z</text><text x="290" y="70">x&#8242;</text>
+  <line x1="30" y1="65" x2="38" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="120" y1="65" x2="186" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="270" y1="65" x2="288" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <text x="430" y="20" font-weight="bold">GAN</text>
+  <rect x="400" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="412" y="70">Generator</text>
+  <rect x="560" y="40" width="100" height="50" fill="#fff" stroke="#1a1a1a"/><text x="568" y="70">Discriminator</text>
+  <text x="380" y="70">z</text><text x="500" y="62">x&#8242;</text><text x="500" y="100">x</text><text x="672" y="70">d</text>
+  <line x1="390" y1="65" x2="398" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="480" y1="65" x2="558" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="510" y1="95" x2="558" y2="80" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="660" y1="65" x2="668" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; Structure of a VAE (encoder &rarr; latent z &rarr; decoder) and a GAN (generator and discriminator).</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> In a GAN, what are the inputs and outputs of the generator and the discriminator, and what objective does each optimise?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> GANs can be trained for <em>unsupervised</em> domain transfer (e.g. English&harr;French, image&harr;image) without paired data, whereas a VAE trained as a translator typically needs paired supervision. Explain why GANs allow this.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> List three practical applications of GANs covered in the subject.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; hard.</span> During GAN training the discriminator becomes near-perfect very early and the generator stops improving. Explain what has gone wrong with the gradient signal and name one remedy.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> The <strong>generator</strong> $G$ takes a latent vector $z$ (sampled from a simple prior such as $\mathcal{N}(0,I)$) and outputs a fake sample $x'$; it minimises the value function, learning to fool $D$ by making fake scores look real. The <strong>discriminator</strong> $D$ takes real $x$ and fake $x'$ and outputs a score; it maximises the value function, learning to assign high scores to real and low scores to fake. Together they play the min&ndash;max game $\min_G \max_D V(G,D)$.</p>
+  <p><strong>2.</strong> The discriminator provides a <em>learned</em> loss that only judges whether a sample looks like it belongs to the target domain &mdash; it never needs the correct paired output. So $G$ can learn to map a source-domain sample to a realistic target-domain sample using only two unpaired collections, optionally with a cycle-consistency constraint. A VAE's reconstruction loss instead compares the output to a specific target, which requires paired examples.</p>
+  <p><strong>3.</strong> Any three of: sample generation (sharper than VAE), semi-supervised learning (discriminator predicts labels), missing-data imputation / image inpainting, domain transfer, super-resolution, disentangled representation learning.</p>
+  <p><strong>4.</strong> If $D$ is near-perfect, the generator's gradient through $D$ vanishes (the saturating $\log(1-D(G(z)))$ term is flat where $D(G(z))\approx 0$), so $G$ receives almost no learning signal &mdash; a vanishing-gradient/saturation failure that can precede mode collapse. Remedies include the non-saturating generator loss, balancing $G$/$D$ update frequency, or using a smoother divergence (e.g. Wasserstein / gradient penalty).</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 3</p>
+  <p class="q-topic">Convolutional Neural Networks &mdash; Architecture Search Block</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> In a residual block $h^{(l+1)} = f(h^{(l)}) + h^{(l)}$, which path carries the nonlinear transformation and which carries the identity? Why does the identity path help train very deep networks?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> A small cell produced by neural architecture search takes $h_{i-1}\in\mathbb{R}^{H\times W\times C}$ with $C=200$ and applies, in parallel, the following to produce three branches that are summed (all preserve $C=200$): (i) a depth-wise separable $3\times3$ convolution, (ii) a depth-wise separable $5\times5$ convolution, (iii) a $3\times3$ average-pooling. Count the <em>weight</em> parameters (ignore biases) of this cell, and report the storage in bytes if saved as float32.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> The residual function $f(\cdot)$ (the convolutional sub-path) carries the nonlinear transformation; the skip connection carries the identity (it simply passes $h^{(l)}$ through). During backpropagation the identity path adds a direct gradient route with derivative $1$, so the gradient reaches earlier layers without being repeatedly multiplied by small factors &mdash; alleviating vanishing gradients and letting many layers stack.</p>
+  <p><strong>2.</strong> Average pooling has no learnable weights. Each depth-wise separable conv = depth-wise ($k\times k\times C$) + point-wise ($1\times1\times C\times C$):
+    <ul>
+      <li>sep $3\times3$: $3\times3\times200 + 1\times1\times200\times200 = 1{,}800 + 40{,}000 = 41{,}800$</li>
+      <li>sep $5\times5$: $5\times5\times200 + 1\times1\times200\times200 = 5{,}000 + 40{,}000 = 45{,}000$</li>
+      <li>avg-pool: $0$</li>
+    </ul>
+    Total $= 41{,}800 + 45{,}000 = 86{,}800$ weights. At 4 bytes per float32: $86{,}800\times4 = \mathbf{347{,}200}$ bytes ($\approx 339$ KB).</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 4</p>
+  <p class="q-topic">Probability, Information Theory, and Learning Principles</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Define prior, likelihood, and posterior, and write Bayes' theorem relating them.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> State two key properties of the Kullback&ndash;Leibler divergence $\mathrm{KL}(P\,\|\,Q)$ (one of which a true distance metric would <em>not</em> share).</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What is the fundamental difference between the maximum likelihood (MLE) and maximum a posteriori (MAP) principles?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Show, starting from the Gaussian likelihood assumption $p(y|x,\theta)=\mathcal{N}(f_\theta(x),\sigma^2)$, that maximising the log-likelihood over a dataset is equivalent to minimising the mean squared error.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Bayes: $p(\theta|X) = \dfrac{p(X|\theta)\,p(\theta)}{p(X)}$. The <strong>prior</strong> $p(\theta)$ encodes belief about the model before seeing data; the <strong>likelihood</strong> $p(X|\theta)$ is how probable the data are under the model; the <strong>posterior</strong> $p(\theta|X)$ is the updated belief about the model after seeing the data.</p>
+  <p><strong>2.</strong> $\mathrm{KL}(P\|Q)\ge 0$ with equality iff $P=Q$; and it is <strong>asymmetric</strong>, $\mathrm{KL}(P\|Q)\ne\mathrm{KL}(Q\|P)$ in general. Asymmetry (and the lack of a triangle inequality) means it is <em>not</em> a true distance metric.</p>
+  <p><strong>3.</strong> MLE maximises the data likelihood $p(X|\theta)$ alone. MAP maximises the posterior $p(\theta|X)\propto p(X|\theta)p(\theta)$, i.e. it additionally takes a prior over the parameters into account, which acts as regularization.</p>
+  <p><strong>4.</strong> For i.i.d. data, $\log p(Y|X,\theta)=\sum_i \log \mathcal{N}(y_i; f_\theta(x_i),\sigma^2) = \sum_i\left[-\tfrac{(y_i-f_\theta(x_i))^2}{2\sigma^2} - \tfrac12\log(2\pi\sigma^2)\right]$. The second term is constant in $\theta$, so maximising the log-likelihood is equivalent to minimising $\sum_i (y_i-f_\theta(x_i))^2$, i.e. the (mean) squared error.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 5</p>
+  <p class="q-topic">Neural Network Basics and Activation Functions</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> State the universal approximation theorem (informally). Does it tell you how many neurons or how to find the weights?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Why can a single-layer perceptron not learn the XOR function, and what fixes this?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Compare the sigmoid and ReLU activations in terms of their gradients. Why is ReLU often preferred in deep networks?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Why is parameter initialisation important? Explain specifically why initialising all weights to zero fails.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Under mild assumptions, a feed-forward network with a single hidden layer and a suitable nonlinearity can approximate any continuous function on a compact domain to arbitrary accuracy, given enough hidden units. It is an existence result: it does <em>not</em> say how many neurons are needed, nor how to find the weights (training may still be hard).</p>
+  <p><strong>2.</strong> XOR is not linearly separable, and a single perceptron can only realise a linear decision boundary. Adding a hidden layer (with a nonlinearity) lets the network combine multiple linear boundaries and separate the XOR classes.</p>
+  <p><strong>3.</strong> The sigmoid saturates for large $|x|$, where its derivative $\to 0$; chaining many such layers multiplies small derivatives and causes vanishing gradients. ReLU has gradient exactly $1$ for positive inputs (and $0$ for negative), so positive-path gradients pass through undiminished; it is also cheap to compute. Hence ReLU trains deep networks more reliably (caveat: "dead" units for persistently negative inputs).</p>
+  <p><strong>4.</strong> Initialisation sets the scale of activations and gradients; poor scaling causes vanishing/exploding signals and slow or failed convergence (good schemes, e.g. orthogonal or variance-preserving, help). Initialising <em>all</em> weights to zero makes every neuron in a layer compute the same output and receive the same gradient, so they update identically and remain identical forever &mdash; the symmetry is never broken and the layer cannot learn distinct features.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 6</p>
+  <p class="q-topic">Reinforcement Learning and Physics-Informed Neural Networks</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> How does reinforcement learning (RL) differ from supervised learning in terms of the training signal?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Why can ordinary backpropagation from labelled examples not be used directly in the basic RL setting, and what does the agent optimise instead?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Describe the loss function of a physics-informed neural network (PINN). How does the physics term relate to regularization?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> Give two challenges that limit PINNs in real applications.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> In supervised learning every input comes with a correct label to imitate. In RL there are no per-step labels; the agent receives only scalar rewards (or penalties) for the actions it takes in an environment, often delayed, and must discover good behaviour through interaction.</p>
+  <p><strong>2.</strong> There is no labelled target to take a gradient against for each action, and the reward signal is non-differentiable w.r.t. the action and delayed. So the agent learns a <strong>policy</strong> that maximises expected cumulative reward (the return), using RL algorithms (value-based, policy-gradient, etc.) rather than plain supervised backprop on labels.</p>
+  <p><strong>3.</strong> A PINN's loss adds a physics-residual term to the usual data term:
+  $$L = L_{\text{data}} + \lambda\, L_{\text{physics}},$$
+  where $L_{\text{data}}$ fits observations and $L_{\text{physics}}$ penalises violation of the known governing equation, e.g. for a PDE $\mathcal{F}(u)=0$, $L_{\text{physics}} = \tfrac{1}{M}\sum_j \lVert \mathcal{F}(u_\theta(t_j))\rVert^2$, with the required derivatives obtained by automatic differentiation. The physics term acts as a regularizer: it constrains the network to solutions consistent with prior physical knowledge, analogous to imposing a prior in MAP.</p>
+  <p><strong>4.</strong> Any two reasonable points, e.g.: (i) you must already know an accurate, differentiable governing equation &mdash; if the physics is unknown or only approximate, the constraint can mislead; (ii) balancing the data and physics loss terms (choosing $\lambda$) is delicate, and the combined objective can be hard to optimise (stiff or multi-scale PDEs cause ill-conditioning, competing gradients, and slow/failed convergence); (iii) computing high-order derivatives via autodiff and enforcing the residual on many collocation points is computationally expensive.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 7</p>
+  <p class="q-topic">Coding Question</p>
+  <p>The code below defines a variational autoencoder (VAE) and its loss, plus one training step. It contains <strong>3 bugs</strong>. Find and correct them.</p>
+<pre>class VAE(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.enc     = nn.Linear(784, 400)
+        self.fc_mu   = nn.Linear(400, 20)
+        self.fc_logv = nn.Linear(400, 20)
+        self.dec1    = nn.Linear(20, 400)
+        self.dec2    = nn.Linear(400, 784)
+
+    def reparameterize(self, mu, logvar):
+        std = torch.exp(0.5 * logvar)
+        eps = torch.randn_like(std)
+        return mu + std                       #  ?
+
+    def forward(self, x):                      # x already flattened to (B, 784)
+        h        = F.relu(self.enc(x))
+        mu, logv = self.fc_mu(h), self.fc_logv(h)
+        z        = self.reparameterize(mu, logv)
+        h        = F.relu(self.dec1(z))
+        return torch.sigmoid(self.dec2(h)), mu, logv
+
+def vae_loss(recon, x, mu, logv):
+    bce = F.binary_cross_entropy(recon, x, reduction='sum')
+    kld = -0.5 * torch.sum(1 + logv - mu.pow(2) - logv.exp())
+    return bce - kld                           #  ?
+
+# one training step
+optimizer.zero_grad()
+recon, mu, logv = model(images)                # images: (B, 1, 28, 28)
+loss = vae_loss(recon, images, mu, logv)       #  ?
+loss.backward()
+optimizer.step()</pre>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li><strong><code>reparameterize</code> drops the noise.</strong> It returns <code>mu + std</code>, ignoring <code>eps</code>, so there is no stochasticity and the trick does nothing. It should be <code>return mu + std * eps</code> (equivalently <code>mu + eps * std</code>).</li>
+    <li><strong>Wrong sign in the loss.</strong> The ELBO objective is reconstruction <em>plus</em> KL, so the loss should be <code>bce + kld</code>, not <code>bce - kld</code>. (With the minus sign the optimiser would <em>maximise</em> the KL term and push the posterior away from the prior.)</li>
+    <li><strong>Shape mismatch into the loss.</strong> <code>forward</code> expects a flattened $(B,784)$ input and <code>recon</code> is $(B,784)$, but <code>images</code> is $(B,1,28,28)$, so <code>binary_cross_entropy(recon, images, ...)</code> fails / broadcasts incorrectly. Flatten first, e.g. <code>x = images.view(images.size(0), -1)</code> and pass <code>x</code> to both <code>model</code> and <code>vae_loss</code>.</li>
+  </ol>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 8</p>
+  <p class="q-topic">Feedback (not part of the final exam)</p>
+  <p>This question will not appear in the final exam. Please provide any feedback on the practice test or suggestions for the final exam.</p>
+</div>
+</body>
+</html>

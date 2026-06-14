@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCEN90048 Practice Exam C &mdash; Final Exam 2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px; line-height: 1.7; color: #1a1a1a; background: #fff;
+    max-width: 780px; margin: 0 auto; padding: 48px 32px 80px;
+  }
+  h1 { font-size: 1.5rem; font-weight: bold; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; margin-bottom: 8px; }
+  .subtitle { font-size: 0.9rem; color: #555; margin-bottom: 36px; }
+  h2 { font-size: 1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; margin: 36px 0 12px; color: #1a1a1a; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 28px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 10px 1.4em; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ccc; margin: 40px 0; }
+  .question { margin-bottom: 8px; }
+  .q-number { font-size: 1.15rem; font-weight: bold; margin-bottom: 4px; }
+  .q-topic { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-bottom: 14px; }
+  .difficulty { font-size: 0.8rem; font-style: italic; color: #888; }
+  .subquestion { margin-bottom: 10px; padding-left: 1em; border-left: 3px solid #ddd; }
+  details { margin-top: 18px; border: 1px solid #d0d0d0; border-radius: 4px; }
+  summary { cursor: pointer; padding: 8px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #444; user-select: none; background: #f7f7f7; border-radius: 4px; }
+  summary:hover { background: #efefef; }
+  .answer-body { padding: 14px 18px; font-size: 0.95rem; border-top: 1px solid #d0d0d0; }
+  .answer-body p { margin-bottom: 10px; }
+  .answer-body ol, .answer-body ul { margin: 8px 0 10px 1.4em; }
+  .answer-body li { margin-bottom: 6px; }
+  pre { background: #f4f4f4; border: 1px solid #ddd; border-radius: 3px; padding: 14px 16px; font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; line-height: 1.5; overflow-x: auto; margin: 12px 0; white-space: pre; }
+  code { font-family: 'Courier New', Courier, monospace; font-size: 0.88em; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.9rem; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  .fig { border: 1px solid #ddd; border-radius: 4px; padding: 14px; margin: 14px 0; background: #fcfcfc; text-align: center; }
+  .fig svg { max-width: 100%; height: auto; }
+  .fig-cap { font-size: 0.8rem; color: #777; font-style: italic; margin-top: 8px; }
+  .nav { font-size: 0.85rem; margin-bottom: 24px; }
+  .nav a { color: #1a1a1a; }
+  @media (max-width: 600px) { body { padding: 24px 16px 60px; } }
+</style>
+</head>
+<body>
+<p class="nav"><a href="index.html">&larr; All practice exams</a></p><h1>MCEN90048 Practice Exam C &mdash; Final Exam 2026</h1>
+<p class="subtitle">Artificial Intelligence for Engineers &nbsp;&middot;&nbsp; 8 Questions &nbsp;&middot;&nbsp; 180 minutes &nbsp;&middot;&nbsp; This submission will not be graded.</p>
+
+<h2>Instructions</h2>
+<p>This is a practice test for the final exam. It has the same <em>structure</em> as the real paper, but these questions, answers, and difficulty labels are for practice only. The real exam will omit labels/answers and use different questions. You may attempt it multiple times.</p>
+<p><strong>Difficulty levels:</strong></p>
+<ul>
+  <li><strong>Easy</strong> – Basic understanding of topics and technical terms, covered in lecture slides or tutorials.</li>
+  <li><strong>Average</strong> – Clear understanding; you need to know details of and rationale behind algorithms or methods.</li>
+  <li><strong>Challenging</strong> – In-depth understanding; you need to know merits, drawbacks, and how to select or combine methods.</li>
+</ul>
+<p><strong>Question types:</strong></p>
+<ul>
+  <li><strong>Multiple-choice</strong> – Not included here; see the quizzes for examples.</li>
+  <li><strong>Structured answers</strong> – Write sentences or paragraphs; may require equations, lists, figures, or tables.</li>
+  <li><strong>Coding</strong> – A code snippet is provided with errors; find and correct them.</li>
+</ul>
+<hr>
+<div class="question">
+  <p class="q-number">Question 1</p>
+  <p class="q-topic">Recurrent Neural Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="14">
+  <defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <!-- inputs -->
+  <text x="20" y="60">h&#8348;&#8331;&#8321;</text>
+  <text x="20" y="180">x&#8348;</text>
+  <!-- forget gate box -->
+  <rect x="150" y="140" width="70" height="40" fill="#fff" stroke="#1a1a1a"/>
+  <text x="166" y="165">&#963; gate</text>
+  <text x="155" y="200" font-size="12" fill="#666">f&#8348; = func(h&#8348;&#8331;&#8321;, x&#8348;)</text>
+  <!-- multiply node 1 -->
+  <circle cx="320" cy="55" r="16" fill="#fff" stroke="#1a1a1a"/><text x="314" y="60">&#215;</text>
+  <text x="300" y="30" font-size="12" fill="#666">f&#8348;</text>
+  <!-- multiply node 2 -->
+  <circle cx="320" cy="150" r="16" fill="#fff" stroke="#1a1a1a"/><text x="314" y="155">&#215;</text>
+  <text x="280" y="120" font-size="12" fill="#666">(1&#8722;f&#8348;)</text>
+  <text x="330" y="190" font-size="12" fill="#666">z&#8348; (candidate)</text>
+  <!-- add node -->
+  <circle cx="470" cy="100" r="18" fill="#fff" stroke="#1a1a1a"/><text x="463" y="106">+</text>
+  <!-- output -->
+  <text x="560" y="105">h&#8348;</text>
+  <!-- arrows -->
+  <line x1="60" y1="55" x2="302" y2="55" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="60" y1="175" x2="148" y2="165" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="222" y1="158" x2="302" y2="152" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="320" y1="135" x2="320" y2="90" stroke="#bbb" stroke-dasharray="3 3"/>
+  <line x1="336" y1="55" x2="450" y2="92" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="336" y1="150" x2="450" y2="108" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="488" y1="100" x2="550" y2="100" stroke="#1a1a1a" marker-end="url(#ar)"/>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; A single-gate (minimalRNN-style) gated cell. The gate output f&#8348; mixes the previous state h&#8348;&#8331;&#8321; with the candidate state z&#8348;.</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> A first-order Markov chain assumes $q(x_{\tau+1}\mid x_\tau,\dots,x_1)=q(x_{\tau+1}\mid x_\tau)$. Why is this assumption limiting for tasks like answering a question about an earlier sentence, and how do hidden states address it?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> A GRU uses an update gate $u_\tau$ and a reset gate $r_\tau$ with hidden-state update $h_\tau = u_\tau\odot h_{\tau-1} + (1-u_\tau)\odot z_\tau$. Under what condition on $u_\tau$ is the previous state preserved unchanged? What is the role of the reset gate?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> GRU and LSTM have different architectures yet both preserve long-term memory well. What common mechanism lets both avoid vanishing/exploding gradients?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li>A first-order chain has no memory beyond the current state, so it cannot use information from words/states several steps back (e.g. "raining" earlier in the passage). Modelling long dependencies with higher-order chains is intractable because the number of past inputs is large and unknown and each input may itself be high-dimensional. A hidden state $h_\tau$ summarises the relevant history in a fixed-size vector, carried forward and updated each step, so arbitrarily long context can be represented compactly.</li>
+    <li>When $u_\tau = \mathbf{1}$, $h_\tau = h_{\tau-1}$, so the previous state is copied unchanged (memory preserved). The reset gate $r_\tau$ controls how much of the previous hidden state is allowed into the candidate $z_\tau = \tanh(x W_x + (r_\tau\odot h_{\tau-1})W_h)$ &mdash; i.e. how much past context is used when proposing new content, letting the unit "drop" stale history.</li>
+    <li>Both use multiplicative <strong>gates</strong> that interpolate between forgetting the previous state and passing it through. When the gate keeps the state, the recurrence behaves like a near-identity (additive) update, so the gradient can flow back across many steps without being repeatedly scaled down or up. The gates are learned and data-dependent, so the network controls retention per step; with proper initialisation this prevents both vanishing and exploding gradients.</li>
+  </ol>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 2</p>
+  <p class="q-topic">Generative Models</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Generative models are split into explicit-density and implicit-density families. Give one example of each and say what distinguishes them.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Within explicit-density models, what is the difference between a <em>tractable</em> density (e.g. an autoregressive PixelRNN) and an <em>approximate/intractable</em> density (e.g. a VAE)? What quantity does the VAE optimise as a surrogate?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> A plain autoencoder maps $x\to z\to x'$. Why can it not, in general, be used to <em>generate</em> new realistic samples, and how does a VAE fix this?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> An <strong>explicit-density</strong> model defines (and can evaluate, exactly or approximately) a likelihood $p_\theta(x)$ &mdash; e.g. autoregressive models (PixelRNN/PixelCNN), or VAEs (approximate). An <strong>implicit-density</strong> model can produce samples without ever writing down $p_\theta(x)$ &mdash; e.g. a GAN, which learns a generator that maps noise to samples and is trained only through a discriminator. The distinction is whether the model exposes an explicit likelihood or only a sampling procedure.</p>
+  <p><strong>2.</strong> A tractable density can be evaluated directly: PixelRNN factorises $p(x)=\prod_i p(x_i\mid x_{<i})$ and computes the exact likelihood. A VAE's marginal $p_\theta(x)=\int p_\theta(x|z)p(z)\,dz$ is intractable, so it cannot be maximised directly; instead the VAE maximises a tractable lower bound on $\log p_\theta(x)$, the Evidence (Variational) Lower Bound (ELBO).</p>
+  <p><strong>3.</strong> A plain autoencoder only learns to reconstruct training points; its latent space has no imposed structure, so latent vectors that were not produced from a real $x$ (e.g. random draws) typically decode to garbage &mdash; there is no prior to sample from. A VAE makes the encoder output a <em>distribution</em> $q_\phi(z|x)$ and regularises it (via the KL term) toward a known prior $p(z)$, so the latent space is continuous and matches a distribution we can sample; drawing $z\sim p(z)$ and decoding then yields plausible new samples.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 3</p>
+  <p class="q-topic">Convolutional Neural Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" font-family="'Courier New', monospace" font-size="15">
+  <text x="10" y="18" font-family="Georgia, serif" font-size="13">Input (4&#215;4)</text>
+  <!-- input grid -->
+  <g>
+    <rect x="10" y="30" width="160" height="160" fill="none" stroke="#1a1a1a"/>
+    <line x1="50" y1="30" x2="50" y2="190" stroke="#ccc"/><line x1="90" y1="30" x2="90" y2="190" stroke="#ccc"/><line x1="130" y1="30" x2="130" y2="190" stroke="#ccc"/>
+    <line x1="10" y1="70" x2="170" y2="70" stroke="#ccc"/><line x1="10" y1="110" x2="170" y2="110" stroke="#ccc"/><line x1="10" y1="150" x2="170" y2="150" stroke="#ccc"/>
+    <text x="25" y="55">1</text><text x="65" y="55">2</text><text x="105" y="55">0</text><text x="145" y="55">1</text>
+    <text x="25" y="95">0</text><text x="65" y="95">1</text><text x="105" y="95">3</text><text x="145" y="95">2</text>
+    <text x="25" y="135">2</text><text x="65" y="135">0</text><text x="105" y="135">1</text><text x="145" y="135">1</text>
+    <text x="25" y="175">1</text><text x="65" y="175">1</text><text x="105" y="175">0</text><text x="145" y="175">2</text>
+  </g>
+  <text x="200" y="115" font-family="Georgia, serif" font-size="20">&#8727;</text>
+  <text x="230" y="18" font-family="Georgia, serif" font-size="13">Kernel (3&#215;3)</text>
+  <g>
+    <rect x="230" y="30" width="120" height="120" fill="none" stroke="#1a1a1a"/>
+    <line x1="270" y1="30" x2="270" y2="150" stroke="#ccc"/><line x1="310" y1="30" x2="310" y2="150" stroke="#ccc"/>
+    <line x1="230" y1="70" x2="350" y2="70" stroke="#ccc"/><line x1="230" y1="110" x2="350" y2="110" stroke="#ccc"/>
+    <text x="245" y="55">1</text><text x="285" y="55">0</text><text x="325" y="55">1</text>
+    <text x="245" y="95">0</text><text x="285" y="95">1</text><text x="325" y="95">0</text>
+    <text x="245" y="135">1</text><text x="285" y="135">0</text><text x="325" y="135">1</text>
+  </g>
+  <text x="375" y="115" font-family="Georgia, serif" font-size="20">=</text>
+  <text x="410" y="18" font-family="Georgia, serif" font-size="13">Output (2&#215;2)</text>
+  <g>
+    <rect x="410" y="30" width="120" height="120" fill="none" stroke="#1a1a1a"/>
+    <line x1="470" y1="30" x2="470" y2="150" stroke="#ccc"/><line x1="410" y1="90" x2="530" y2="90" stroke="#ccc"/>
+    <text x="432" y="70">A</text><text x="492" y="70">B</text>
+    <text x="432" y="130">C</text><text x="492" y="130">D</text>
+  </g>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; A 3&#215;3 convolution (cross-correlation, VALID padding, stride 1) of a 4&#215;4 input. Fill in A, B, C, D.</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Figure 1 shows a $3\times3$ convolution (cross-correlation, VALID padding, stride 1) of a $4\times4$ input. Compute the four output values A, B, C, D.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Why do practitioners prefer small kernels (e.g. stacking $3\times3$ layers, or factorising a $7\times7$ into $1\times7$ and $7\times1$) over a single large kernel?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> If you stack $L$ convolutional layers each with a $3\times3$ kernel and stride 1, what is the receptive field of a neuron in the output layer (in pixels of the input)? Evaluate it for $L=10$.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> A 22-layer CNN built only from convolution and pooling layers was trained on $224\times224$ images. Can it process $512\times512$ inputs? Justify briefly.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Using the kernel $\begin{smallmatrix}1&0&1\\0&1&0\\1&0&1\end{smallmatrix}$ on the $4\times4$ input:
+    <ul>
+      <li>$A = 1+0+2+1 = 5$ (top-left window)</li>
+      <li>$B = 2+1+3+1 = 7$ (top-right window)</li>
+      <li>$C = 3+1 = 4$ (bottom-left window)</li>
+      <li>$D = 1+2+1+1+2 = 7$ (bottom-right window)</li>
+    </ul>
+    (Each value sums the five input pixels under the 1-entries of the kernel.) So $A,B,C,D = 5,7,4,7$.</p>
+  <p><strong>2.</strong> Small/factorised kernels achieve a large effective receptive field with far fewer parameters and less computation. Two stacked $3\times3$ layers cover a $5\times5$ field using $2\times9=18$ weights per channel vs $49$ for a $7\times7$; a $1\times7$ + $7\times1$ pair uses $14$ vs $49$. They also add extra nonlinearities, increasing expressiveness.</p>
+  <p><strong>3.</strong> Receptive field $= 1 + L(k-1) = 1 + 2L$ for $k=3$. For $L=10$: $1+20 = 21$, i.e. a $21\times21$ region.</p>
+  <p><strong>4.</strong> Yes. Convolution and pooling layers operate locally and are defined for any spatial size, so the network runs on $512\times512$ inputs (producing correspondingly larger feature maps). A size constraint would only arise if a <em>fully connected</em> layer fixed the flattened dimension &mdash; which this conv/pool-only network does not have.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 4</p>
+  <p class="q-topic">Regularization Methods</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Define transfer learning and state the condition under which it is successful.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Explain knowledge distillation: what are the teacher and student, and what does the student learn from?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What is an adversarial example, and how does adversarial learning use them as a regularizer? Can adversarial examples be found without access to the model's parameters?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What is label smoothing and what failure mode of the trained classifier does it address?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Transfer learning reuses a representation learned on a source task A to help a target task B (by reusing/fine-tuning the pretrained features). It succeeds when the representation learned for A is also useful for B &mdash; i.e. the tasks share low/mid-level structure (e.g. ImageNet features transferring to medical X-ray classification).</p>
+  <p><strong>2.</strong> A large/accurate <strong>teacher</strong> model is trained first; a smaller <strong>student</strong> is then trained to match the teacher's <em>soft outputs</em> (the full probability distribution, not just the hard label). The soft targets carry "dark knowledge" about class similarities, letting the student generalise better and act as a regularizer/compressor.</p>
+  <p><strong>3.</strong> An adversarial example is an input with a small, often imperceptible perturbation that causes the model to misclassify it. Adversarial learning augments training with such perturbed inputs (paired with correct labels), forcing the model to be robust in a neighbourhood of each point &mdash; a robustness-promoting regularizer. Yes: adversarial examples can be found <em>without</em> the model's parameters (black-box / transfer attacks), because different models are often vulnerable to the same examples.</p>
+  <p><strong>4.</strong> Label smoothing replaces hard one-hot targets with softened targets (e.g. $1-\varepsilon$ for the true class, $\varepsilon$ spread over the rest). It addresses over-confidence: with hard targets the network is driven to produce extreme logits and miscalibrated, over-confident predictions; smoothing keeps the predicted distribution less peaked and improves calibration and generalisation. It is also useful under class imbalance alongside reweighting.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 5</p>
+  <p class="q-topic">Optimization and Gradient Descent</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Write the basic gradient-descent update rule and identify the role of the learning rate $\alpha$.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What problem does the momentum method solve, and how does it modify the plain SGD update?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Why are learning-rate schedules used? Give one common schedule covered in the subject.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> During training the loss oscillates wildly and sometimes diverges. What is the most likely cause and what would you change first?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> $\theta_{t+1} = \theta_t - \alpha\nabla L(\theta_t)$. The learning rate $\alpha>0$ sets the step size along the negative gradient: too small &rarr; slow convergence; too large &rarr; overshooting/divergence.</p>
+  <p><strong>2.</strong> Plain SGD oscillates across steep directions and crawls along shallow ones (and is slowed by noisy gradients). Momentum accumulates an exponentially-decaying running average of past gradients, $v_{t+1}=\beta v_t + \nabla L$, $\theta_{t+1}=\theta_t-\alpha v_{t+1}$, damping oscillations and accelerating in consistent directions &mdash; like a heavy ball rolling downhill. (Adam additionally adapts per-parameter rates.)</p>
+  <p><strong>3.</strong> A large rate helps early progress but prevents fine convergence later; a schedule lowers $\alpha$ over time so the optimiser settles into a minimum. A common one: step decay &mdash; e.g. halve the learning rate whenever the (training/validation) loss stops improving for several epochs (also: cosine decay, warmup).</p>
+  <p><strong>4.</strong> Most likely the learning rate is too high (steps overshoot the minimum). First reduce $\alpha$ (or add a warmup/schedule); if instability persists, consider gradient clipping or checking initialisation/normalisation.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 6</p>
+  <p class="q-topic">Graph Neural Networks and Transformers</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Give two reasons CNNs are ill-suited to graph data and two reasons RNNs are too.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> In a graph convolutional network (GCN), the update is $h_v^{new} = \sigma\!\big(W\cdot \mathrm{mean}_{u\in N(v)\cup\{v\}} h_u\big)$. Why is the self-loop ($\cup\{v\}$) included, and what is a known drawback of stacking many GCN layers?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> Using Figure 2, run one GCN-style aggregation step with <em>mean over neighbours and self</em> and identity update (no $W$, no $\sigma$). Compute each node's new feature.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What property must the aggregation function in a message-passing layer satisfy, and why?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> CNNs: nodes have varying degree (no fixed neighbourhood to convolve over) and graphs have no spatial ordering, so a fixed grid kernel does not apply (reshaping to a grid destroys structure). RNNs: graphs are not sequences (any node ordering is arbitrary) and cycles make a recurrence undefined; long-range dependencies/vanishing gradients also worsen on large graphs.</p>
+  <p><strong>2.</strong> The self-loop keeps a node's own features when forming its new representation (otherwise a node would be described purely by its neighbours and lose its own information). Drawback of many layers: <strong>over-smoothing</strong> &mdash; repeated neighbour averaging makes all node features converge to nearly the same vector (like over-blurring), so GNNs rarely benefit beyond about 2&ndash;4 layers (related: over-squashing of long-range signals).</p>
+  <p><strong>3.</strong> Include self: $N(A)\cup\{A\}=\{A,B,D\}$, etc.
+    <ul>
+      <li>$h_A' = (2+4+8)/3 = 4.67$</li>
+      <li>$h_B' = (4+2+6+8)/4 = 5.0$</li>
+      <li>$h_C' = (6+4+8)/3 = 6.0$</li>
+      <li>$h_D' = (8+2+4+6)/4 = 5.0$</li>
+    </ul></p>
+  <p><strong>4.</strong> It must be <strong>permutation-invariant</strong> (e.g. sum, mean, max): a node's neighbours form an unordered set with no canonical ordering, so the layer's output must not depend on the order in which neighbours are listed.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 7</p>
+  <p class="q-topic">Coding Question</p>
+  <p>The function below is meant to implement scaled dot-product attention, $\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$, for tensors of shape (batch, seq_len, $d_k$). It contains <strong>3 bugs</strong>. Find and correct them.</p>
+<pre>import torch, math
+import torch.nn.functional as F
+
+def scaled_dot_product_attention(Q, K, V):
+    # Q, K, V: (batch, seq_len, d_k)
+    d_k     = Q.size(-1)
+    scores  = torch.matmul(Q, K)              #  ?
+    scores  = scores / d_k                     #  ?
+    weights = F.softmax(scores, dim=0)         #  ?
+    output  = torch.matmul(weights, V)
+    return output, weights</pre>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li><strong>Missing transpose of K.</strong> $QK^\top$ requires transposing the last two dims of <code>K</code>; <code>torch.matmul(Q, K)</code> has mismatched inner dimensions. Use <code>scores = torch.matmul(Q, K.transpose(-2, -1))</code>, giving shape (batch, seq_len, seq_len).</li>
+    <li><strong>Wrong scaling.</strong> The factor is $\sqrt{d_k}$, not $d_k$. Use <code>scores = scores / math.sqrt(d_k)</code>.</li>
+    <li><strong>Softmax over the wrong axis.</strong> Attention weights must be normalised over the <em>key</em> dimension (the last axis), so each query's weights sum to 1. Use <code>weights = F.softmax(scores, dim=-1)</code>, not <code>dim=0</code> (the batch axis).</li>
+  </ol>
+  <p>Corrected core:</p>
+  <pre>scores  = torch.matmul(Q, K.transpose(-2, -1)) / math.sqrt(d_k)
+weights = F.softmax(scores, dim=-1)
+output  = torch.matmul(weights, V)</pre>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 8</p>
+  <p class="q-topic">Feedback (not part of the final exam)</p>
+  <p>This question will not appear in the final exam. Please provide any feedback on the practice test or suggestions for the final exam.</p>
+</div>
+</body>
+</html>

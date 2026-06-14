@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCEN90048 Practice Exam D &mdash; Final Exam 2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px; line-height: 1.7; color: #1a1a1a; background: #fff;
+    max-width: 780px; margin: 0 auto; padding: 48px 32px 80px;
+  }
+  h1 { font-size: 1.5rem; font-weight: bold; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; margin-bottom: 8px; }
+  .subtitle { font-size: 0.9rem; color: #555; margin-bottom: 36px; }
+  h2 { font-size: 1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; margin: 36px 0 12px; color: #1a1a1a; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 28px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 10px 1.4em; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ccc; margin: 40px 0; }
+  .question { margin-bottom: 8px; }
+  .q-number { font-size: 1.15rem; font-weight: bold; margin-bottom: 4px; }
+  .q-topic { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-bottom: 14px; }
+  .difficulty { font-size: 0.8rem; font-style: italic; color: #888; }
+  .subquestion { margin-bottom: 10px; padding-left: 1em; border-left: 3px solid #ddd; }
+  details { margin-top: 18px; border: 1px solid #d0d0d0; border-radius: 4px; }
+  summary { cursor: pointer; padding: 8px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #444; user-select: none; background: #f7f7f7; border-radius: 4px; }
+  summary:hover { background: #efefef; }
+  .answer-body { padding: 14px 18px; font-size: 0.95rem; border-top: 1px solid #d0d0d0; }
+  .answer-body p { margin-bottom: 10px; }
+  .answer-body ol, .answer-body ul { margin: 8px 0 10px 1.4em; }
+  .answer-body li { margin-bottom: 6px; }
+  pre { background: #f4f4f4; border: 1px solid #ddd; border-radius: 3px; padding: 14px 16px; font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; line-height: 1.5; overflow-x: auto; margin: 12px 0; white-space: pre; }
+  code { font-family: 'Courier New', Courier, monospace; font-size: 0.88em; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.9rem; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  .fig { border: 1px solid #ddd; border-radius: 4px; padding: 14px; margin: 14px 0; background: #fcfcfc; text-align: center; }
+  .fig svg { max-width: 100%; height: auto; }
+  .fig-cap { font-size: 0.8rem; color: #777; font-style: italic; margin-top: 8px; }
+  .nav { font-size: 0.85rem; margin-bottom: 24px; }
+  .nav a { color: #1a1a1a; }
+  @media (max-width: 600px) { body { padding: 24px 16px 60px; } }
+</style>
+</head>
+<body>
+<p class="nav"><a href="index.html">&larr; All practice exams</a></p><h1>MCEN90048 Practice Exam D &mdash; Final Exam 2026</h1>
+<p class="subtitle">Artificial Intelligence for Engineers &nbsp;&middot;&nbsp; 8 Questions &nbsp;&middot;&nbsp; 180 minutes &nbsp;&middot;&nbsp; This submission will not be graded.</p>
+
+<h2>Instructions</h2>
+<p>This is a practice test for the final exam. It has the same <em>structure</em> as the real paper, but these questions, answers, and difficulty labels are for practice only. The real exam will omit labels/answers and use different questions. You may attempt it multiple times.</p>
+<p><strong>Difficulty levels:</strong></p>
+<ul>
+  <li><strong>Easy</strong> – Basic understanding of topics and technical terms, covered in lecture slides or tutorials.</li>
+  <li><strong>Average</strong> – Clear understanding; you need to know details of and rationale behind algorithms or methods.</li>
+  <li><strong>Challenging</strong> – In-depth understanding; you need to know merits, drawbacks, and how to select or combine methods.</li>
+</ul>
+<p><strong>Question types:</strong></p>
+<ul>
+  <li><strong>Multiple-choice</strong> – Not included here; see the quizzes for examples.</li>
+  <li><strong>Structured answers</strong> – Write sentences or paragraphs; may require equations, lists, figures, or tables.</li>
+  <li><strong>Coding</strong> – A code snippet is provided with errors; find and correct them.</li>
+</ul>
+<hr>
+<div class="question">
+  <p class="q-number">Question 1</p>
+  <p class="q-topic">Convolutional Neural Networks &mdash; Going Deeper</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Naively stacking more convolutional layers can make a deep network perform <em>worse</em> than a shallower one, even on the training set. What is this phenomenon, and what causes it?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Write a residual block and explain, via the backward pass, why it helps train very deep networks.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> DenseNet connects each layer to all subsequent layers within a block. State two advantages this dense connectivity provides.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> Stacking of residual blocks can be interpreted as approximating the integration of an ordinary differential equation (ODE). Explain the analogy.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> The <em>degradation</em> problem: beyond some depth, adding layers increases training error, not just test error. It is not simply overfitting &mdash; very deep plain networks are hard to optimise (vanishing/exploding gradients, difficulty learning identity mappings), so the extra layers fail to even fit the data.</p>
+  <p><strong>2.</strong> A residual block computes $h^{(l+1)} = f(h^{(l)}) + h^{(l)}$, where $f$ is the learnable residual and the skip carries the identity. In the backward pass, $\frac{\partial h^{(l+1)}}{\partial h^{(l)}} = f'(h^{(l)}) + 1$; the $+1$ gives a direct gradient highway so the signal reaches early layers without being repeatedly multiplied by small factors. It is also easy to learn an identity map (set $f\approx 0$), so extra blocks never hurt.</p>
+  <p><strong>3.</strong> Any two: (i) strong gradient flow &mdash; every layer has direct connections to the loss and to earlier features, easing training; (ii) parameter/computational efficiency &mdash; feature reuse means fewer filters/parameters are needed (a small growth rate $k$); (iii) features from all depths are preserved (low- and high-level features remain available downstream).</p>
+  <p><strong>4.</strong> Writing $h^{(l+1)} = h^{(l)} + f(h^{(l)})$ matches one explicit Euler step of $\frac{dh}{dt} = f(h(t))$ with step size 1. Stacking many residual blocks is therefore like integrating this ODE over time, with each block advancing the "state" $h$ by a small learned increment &mdash; the view underlying neural-ODE models.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 2</p>
+  <p class="q-topic">Variational Autoencoders and Generative Adversarial Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="13">
+  <defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <text x="120" y="20" font-weight="bold">VAE</text>
+  <rect x="40"  y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="58" y="70">Encoder</text>
+  <rect x="190" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="206" y="70">Decoder</text>
+  <text x="20"  y="70">x</text><text x="140" y="70">z</text><text x="290" y="70">x&#8242;</text>
+  <line x1="30" y1="65" x2="38" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="120" y1="65" x2="186" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="270" y1="65" x2="288" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <text x="430" y="20" font-weight="bold">GAN</text>
+  <rect x="400" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="412" y="70">Generator</text>
+  <rect x="560" y="40" width="100" height="50" fill="#fff" stroke="#1a1a1a"/><text x="568" y="70">Discriminator</text>
+  <text x="380" y="70">z</text><text x="500" y="62">x&#8242;</text><text x="500" y="100">x</text><text x="672" y="70">d</text>
+  <line x1="390" y1="65" x2="398" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="480" y1="65" x2="558" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="510" y1="95" x2="558" y2="80" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="660" y1="65" x2="668" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; Structure of a VAE (encoder &rarr; latent z &rarr; decoder) and a GAN (generator and discriminator).</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Summarise one key merit and one key drawback of VAEs, and of GANs.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; hard.</span> Propose a model that combines a VAE and a GAN to fix one of the drawbacks you listed, and explain why the combination helps.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> For unpaired image-to-image translation (e.g. horses&harr;zebras) the inputs and targets are not paired. Outline how a cycle-consistency approach lets a GAN-based model learn this mapping.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong>
+    <ul>
+      <li><strong>VAE</strong> &mdash; merit: stable training, an explicit and structured latent space, and an (approximate) likelihood; drawback: pixel-wise reconstruction loss yields blurry samples.</li>
+      <li><strong>GAN</strong> &mdash; merit: sharp, realistic samples and unsupervised domain transfer; drawback: unstable adversarial training, mode collapse, no explicit likelihood/encoder.</li>
+    </ul></p>
+  <p><strong>2.</strong> Example &mdash; a <em>VAE-GAN</em>: keep the VAE's encoder/decoder but replace (or augment) the pixel reconstruction loss with a similarity measured on discriminator feature activations of a jointly-trained GAN. This fixes the VAE's blurriness (the learned feature-space loss rewards perceptually realistic outputs) while retaining the VAE's stable encoder and structured latent space. (Other valid: adversarial autoencoder &mdash; use a discriminator instead of the KL term to match $q(z|x)$ to $p(z)$, removing the need to know $p(z)$'s exact form.)</p>
+  <p><strong>3.</strong> Train two generators $G:X\to Y$ and $F:Y\to X$ with two discriminators (one per domain) so each generator's outputs look like real samples of the target domain. Because there are no pairs, add a <strong>cycle-consistency</strong> loss requiring $F(G(x))\approx x$ and $G(F(y))\approx y$. The adversarial losses make outputs realistic in each domain, and the cycle constraint forces the mappings to be consistent inverses, so content is preserved while style is translated &mdash; all from unpaired collections.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 3</p>
+  <p class="q-topic">Convolutional Neural Networks &mdash; Counting Parameters and Sizes</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> A regular convolution layer has a $3\times3$ kernel, $C_{in}=64$, $C_{out}=128$, and uses biases. How many learnable parameters does it have?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> An encoder path applies, to a $32\times32\times3$ input: Conv ($3\times3$, stride 1, SAME, 16 out) &rarr; MaxPool ($2\times2$, stride 2) &rarr; Conv ($3\times3$, stride 2, padding 1, 32 out). Give the spatial size and channel count after each layer.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> A decoder block takes a $C=64$-channel feature map and applies, in parallel, two branches that are summed: (i) a transposed convolution ($4\times4$ kernel, $C_{in}=64\to C_{out}=64$) and (ii) a depth-wise separable $3\times3$ convolution ($64\to64$). Count the weight parameters (ignore biases) of the block.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> $3\times3\times64\times128 = 73{,}728$ weights, plus $128$ biases $= \mathbf{73{,}856}$ parameters.</p>
+  <p><strong>2.</strong>
+    <ul>
+      <li>After Conv (SAME, stride 1): $32\times32\times16$.</li>
+      <li>After MaxPool ($2\times2$, stride 2): $16\times16\times16$.</li>
+      <li>After Conv ($3\times3$, stride 2, pad 1): $\lfloor(16+2-3)/2\rfloor+1 = 8$, so $8\times8\times32$.</li>
+    </ul></p>
+  <p><strong>3.</strong>
+    <ul>
+      <li>Transposed conv: same weight count as a regular conv with those dims $= 4\times4\times64\times64 = 65{,}536$.</li>
+      <li>Depth-wise separable $3\times3$: depth-wise $3\times3\times64 = 576$ plus point-wise $1\times1\times64\times64 = 4{,}096$, total $4{,}672$.</li>
+      <li>Block total $= 65{,}536 + 4{,}672 = \mathbf{70{,}208}$ weights.</li>
+    </ul></p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 4</p>
+  <p class="q-topic">Regularization and the Bayesian View</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> One form of Bayes' theorem is $p(\theta|X)=\frac{p(X|\theta)p(\theta)}{p(X)}$. Identify prior, likelihood, and posterior, and say which term the denominator $p(X)$ corresponds to.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Explain precisely how regularization arises from the MAP objective, and which prior corresponds to L2 weight decay.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Briefly explain the mechanism of three regularizers from: early stopping, weight decay, dropout, batch normalization, predictive (context) learning, autoencoder pretraining.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> A colleague claims that because dropout removes neurons, it reduces the model's capacity at <em>test</em> time. Explain why this reasoning is wrong.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> $p(\theta)$ is the <strong>prior</strong>, $p(X|\theta)$ the <strong>likelihood</strong>, $p(\theta|X)$ the <strong>posterior</strong>. The denominator $p(X)$ is the <strong>evidence (marginal likelihood)</strong>, a normalising constant independent of $\theta$.</p>
+  <p><strong>2.</strong> MAP maximises $\log p(\theta|X) = \log p(X|\theta) + \log p(\theta) - \log p(X)$. Dropping the constant $\log p(X)$ and negating, we minimise $-\log p(X|\theta) - \log p(\theta)$: the data loss plus a penalty $-\log p(\theta)$, which is the regularizer. A zero-mean <strong>Gaussian prior</strong> on the weights gives $-\log p(\theta)\propto \lVert\theta\rVert_2^2$, i.e. L2 weight decay (a Laplace prior gives L1).</p>
+  <p><strong>3.</strong> (any three)
+    <ul>
+      <li><strong>Early stopping:</strong> halt training when validation loss stops improving, before the model memorises noise.</li>
+      <li><strong>Weight decay:</strong> add $\lambda\lVert\theta\rVert^2$ to the loss to keep weights small (Gaussian prior).</li>
+      <li><strong>Dropout:</strong> randomly zero neurons during training (Bernoulli noise), training an implicit ensemble and preventing co-adaptation.</li>
+      <li><strong>Batch normalization:</strong> normalise each layer's pre-activations per batch to a regular range, then learnable scale/shift.</li>
+      <li><strong>Predictive (context) learning:</strong> hide part of the input and train the network to predict it (missing image patches, next/masked words), forcing useful representations.</li>
+      <li><strong>Autoencoder pretraining:</strong> pretrain by reconstruction so the encoder learns features reused for the supervised task.</li>
+    </ul></p>
+  <p><strong>4.</strong> Dropout is applied only during <em>training</em>; at test time all neurons are used (their outputs scaled by $1-p$, or weights pre-scaled). So no neurons are removed at test time. In fact dropout effectively trains an <em>ensemble</em> of sub-networks and increases the model's effective capacity/robustness rather than reducing it.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 5</p>
+  <p class="q-topic">From Perceptron to Multilayer Networks</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> What operation does a single perceptron compute, and what kind of decision boundary can it represent?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Cross-entropy (logistic) loss and hinge loss are both used to train classifiers. State, for each, what it penalises, and one practical difference.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Why does making a network deeper sometimes help and sometimes hurt? Give one reason for each.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Multilayer perceptrons are universal approximators, yet they give only <em>approximate</em> solutions to complex nonlinear problems. Why is exact recovery generally not guaranteed?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> A perceptron computes a weighted sum of inputs plus a bias, then applies a nonlinear activation: $f(w\cdot x + b)$. By itself it can represent only a <em>linear</em> decision boundary (a hyperplane).</p>
+  <p><strong>2.</strong> <strong>Cross-entropy</strong> penalises the negative log-probability assigned to the true class &mdash; it keeps pushing toward higher confidence even for already-correct points and outputs calibrated probabilities (via softmax/sigmoid). <strong>Hinge</strong> penalises predictions that are correct by less than a margin and is exactly zero once a point is correctly classified beyond the margin (the SVM objective); it focuses on the margin and does not yield probabilities. Practical difference: cross-entropy gives probabilistic outputs and is the default for softmax classifiers; hinge emphasises a max-margin boundary.</p>
+  <p><strong>3.</strong> Helps: greater depth increases representational capacity and lets the network build hierarchical features, often improving performance on complex data. Hurts: deeper networks are harder to optimise (vanishing/exploding gradients, degradation) and can overfit, so more layers can reduce performance unless techniques like residual connections, normalisation, and regularization are used.</p>
+  <p><strong>4.</strong> The universal approximation theorem only guarantees that an approximating network <em>exists</em> (given enough units), not that training will find it; finite capacity, finite data, and non-convex optimisation mean the learned function is an approximation. MLPs fit a smooth approximation rather than solving the exact nonlinear equations.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 6</p>
+  <p class="q-topic">Physics-Informed Neural Networks, Reinforcement Learning, and GNNs</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> What is the major strength of a physics-informed neural network (PINN) compared with a regular neural network trained only on data?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Write the general form of a PINN loss and explain each term for a problem governed by a PDE $\mathcal{F}(u)=0$.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> In reinforcement learning, why is the training signal described as 'evaluative' rather than 'instructive', and what is a policy?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> What are over-smoothing and over-squashing in deep GNNs, and name one mitigation for each.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> A PINN injects known physics (governing equations) into the model, so it can fit the data while remaining consistent with the underlying physical model. This improves generalisation and data-efficiency &mdash; it can work with fewer/noisier measurements because the physics constrains the solution where data are sparse.</p>
+  <p><strong>2.</strong> $L = L_{\text{data}} + \lambda\,L_{\text{physics}}$. $L_{\text{data}}$ is the usual supervised fit to $N$ observed input/output pairs $(t_i,u_i)$. $L_{\text{physics}} = \tfrac{1}{M}\sum_j \lVert\mathcal{F}(u_\theta(t_j))\rVert^2$ penalises violation of the PDE residual at $M$ collocation points, with derivatives obtained by automatic differentiation; $\lambda$ weights the physics term. It behaves like a regularizer encoding prior knowledge.</p>
+  <p><strong>3.</strong> The reward only <em>evaluates</em> how good the action taken was (a scalar score), it does not tell the agent the correct action (which a supervised label would). So the agent must explore and infer good behaviour from rewards. A <strong>policy</strong> is the agent's mapping from states to actions (deterministic or a distribution over actions) that it tunes to maximise expected cumulative reward.</p>
+  <p><strong>4.</strong> <strong>Over-smoothing:</strong> stacking many message-passing layers makes all node representations converge to nearly the same vector (like over-blurring), erasing discriminative information; mitigations include skip/residual connections, normalisation, or jumping-knowledge. <strong>Over-squashing:</strong> information from many distant nodes is compressed through bottleneck edges into a fixed-size vector and gets diluted, hurting long-range tasks; mitigations include adding shortcut edges or graph rewiring.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 7</p>
+  <p class="q-topic">Coding Question</p>
+  <p>The code defines a ResNet residual block and a short training step. It contains <strong>3 bugs</strong>. Find and correct them.</p>
+<pre>class ResNetBlock(nn.Module):
+    def __init__(self, channels):
+        super().__init__()
+        self.conv1 = nn.Conv2d(channels, channels, kernel_size=3, padding=1)
+        self.bn1   = nn.BatchNorm2d(channels)
+        self.conv2 = nn.Conv2d(channels, channels, kernel_size=3, padding=1)
+        self.bn2   = nn.BatchNorm2d(channels)
+
+    def forward(self, x):
+        identity = x
+        out = F.relu(self.bn1(self.conv1(x)))
+        out = self.bn2(self.conv2(out))
+        out = F.relu(out)                 #  ?
+        return out                        #  ?
+
+# training step
+optimizer.zero_grad()
+outputs = model(inputs)
+loss = criterion(outputs, targets)
+optimizer.step()                          #  ?
+loss.backward()</pre>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li><strong>The skip connection is never added.</strong> <code>identity</code> is stored but the residual is never summed, so this is just two stacked conv layers, not a residual block. Add the skip before returning: <code>out = out + identity</code>.</li>
+    <li><strong>ReLU applied in the wrong place / order.</strong> In the standard block the final ReLU is applied <em>after</em> adding the identity, not before. Combine with bug 1: <code>out = F.relu(out + identity)</code> (then <code>return out</code>).</li>
+    <li><strong><code>optimizer.step()</code> is called before <code>loss.backward()</code>.</strong> Gradients must be computed before the optimiser updates the weights. Swap the order: <code>loss.backward()</code> then <code>optimizer.step()</code>.</li>
+  </ol>
+  <p>Corrected <code>forward</code> tail and step:</p>
+  <pre>out = self.bn2(self.conv2(out))
+out = F.relu(out + identity)
+return out
+...
+loss.backward()
+optimizer.step()</pre>
+  <p>(If the block ever changed the channel count or spatial size, the skip would also need a $1\times1$ projection convolution to match shapes &mdash; here the dimensions are preserved, so a plain identity is correct.)</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 8</p>
+  <p class="q-topic">Feedback (not part of the final exam)</p>
+  <p>This question will not appear in the final exam. Please provide any feedback on the practice test or suggestions for the final exam.</p>
+</div>
+</body>
+</html>

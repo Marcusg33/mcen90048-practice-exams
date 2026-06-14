@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCEN90048 Practice Exam A &mdash; Final Exam 2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px; line-height: 1.7; color: #1a1a1a; background: #fff;
+    max-width: 780px; margin: 0 auto; padding: 48px 32px 80px;
+  }
+  h1 { font-size: 1.5rem; font-weight: bold; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; margin-bottom: 8px; }
+  .subtitle { font-size: 0.9rem; color: #555; margin-bottom: 36px; }
+  h2 { font-size: 1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; margin: 36px 0 12px; color: #1a1a1a; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 28px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 10px 1.4em; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ccc; margin: 40px 0; }
+  .question { margin-bottom: 8px; }
+  .q-number { font-size: 1.15rem; font-weight: bold; margin-bottom: 4px; }
+  .q-topic { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-bottom: 14px; }
+  .difficulty { font-size: 0.8rem; font-style: italic; color: #888; }
+  .subquestion { margin-bottom: 10px; padding-left: 1em; border-left: 3px solid #ddd; }
+  details { margin-top: 18px; border: 1px solid #d0d0d0; border-radius: 4px; }
+  summary { cursor: pointer; padding: 8px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #444; user-select: none; background: #f7f7f7; border-radius: 4px; }
+  summary:hover { background: #efefef; }
+  .answer-body { padding: 14px 18px; font-size: 0.95rem; border-top: 1px solid #d0d0d0; }
+  .answer-body p { margin-bottom: 10px; }
+  .answer-body ol, .answer-body ul { margin: 8px 0 10px 1.4em; }
+  .answer-body li { margin-bottom: 6px; }
+  pre { background: #f4f4f4; border: 1px solid #ddd; border-radius: 3px; padding: 14px 16px; font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; line-height: 1.5; overflow-x: auto; margin: 12px 0; white-space: pre; }
+  code { font-family: 'Courier New', Courier, monospace; font-size: 0.88em; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.9rem; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  .fig { border: 1px solid #ddd; border-radius: 4px; padding: 14px; margin: 14px 0; background: #fcfcfc; text-align: center; }
+  .fig svg { max-width: 100%; height: auto; }
+  .fig-cap { font-size: 0.8rem; color: #777; font-style: italic; margin-top: 8px; }
+  .nav { font-size: 0.85rem; margin-bottom: 24px; }
+  .nav a { color: #1a1a1a; }
+  @media (max-width: 600px) { body { padding: 24px 16px 60px; } }
+</style>
+</head>
+<body>
+<p class="nav"><a href="index.html">&larr; All practice exams</a></p><h1>MCEN90048 Practice Exam A &mdash; Final Exam 2026</h1>
+<p class="subtitle">Artificial Intelligence for Engineers &nbsp;&middot;&nbsp; 8 Questions &nbsp;&middot;&nbsp; 180 minutes &nbsp;&middot;&nbsp; This submission will not be graded.</p>
+
+<h2>Instructions</h2>
+<p>This is a practice test for the final exam. It has the same <em>structure</em> as the real paper, but these questions, answers, and difficulty labels are for practice only. The real exam will omit labels/answers and use different questions. You may attempt it multiple times.</p>
+<p><strong>Difficulty levels:</strong></p>
+<ul>
+  <li><strong>Easy</strong> – Basic understanding of topics and technical terms, covered in lecture slides or tutorials.</li>
+  <li><strong>Average</strong> – Clear understanding; you need to know details of and rationale behind algorithms or methods.</li>
+  <li><strong>Challenging</strong> – In-depth understanding; you need to know merits, drawbacks, and how to select or combine methods.</li>
+</ul>
+<p><strong>Question types:</strong></p>
+<ul>
+  <li><strong>Multiple-choice</strong> – Not included here; see the quizzes for examples.</li>
+  <li><strong>Structured answers</strong> – Write sentences or paragraphs; may require equations, lists, figures, or tables.</li>
+  <li><strong>Coding</strong> – A code snippet is provided with errors; find and correct them.</li>
+</ul>
+<hr>
+<div class="question">
+  <p class="q-number">Question 1</p>
+  <p class="q-topic">Recurrent Neural Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="14">
+  <defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <!-- inputs -->
+  <text x="20" y="60">h&#8348;&#8331;&#8321;</text>
+  <text x="20" y="180">x&#8348;</text>
+  <!-- forget gate box -->
+  <rect x="150" y="140" width="70" height="40" fill="#fff" stroke="#1a1a1a"/>
+  <text x="166" y="165">&#963; gate</text>
+  <text x="155" y="200" font-size="12" fill="#666">f&#8348; = func(h&#8348;&#8331;&#8321;, x&#8348;)</text>
+  <!-- multiply node 1 -->
+  <circle cx="320" cy="55" r="16" fill="#fff" stroke="#1a1a1a"/><text x="314" y="60">&#215;</text>
+  <text x="300" y="30" font-size="12" fill="#666">f&#8348;</text>
+  <!-- multiply node 2 -->
+  <circle cx="320" cy="150" r="16" fill="#fff" stroke="#1a1a1a"/><text x="314" y="155">&#215;</text>
+  <text x="280" y="120" font-size="12" fill="#666">(1&#8722;f&#8348;)</text>
+  <text x="330" y="190" font-size="12" fill="#666">z&#8348; (candidate)</text>
+  <!-- add node -->
+  <circle cx="470" cy="100" r="18" fill="#fff" stroke="#1a1a1a"/><text x="463" y="106">+</text>
+  <!-- output -->
+  <text x="560" y="105">h&#8348;</text>
+  <!-- arrows -->
+  <line x1="60" y1="55" x2="302" y2="55" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="60" y1="175" x2="148" y2="165" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="222" y1="158" x2="302" y2="152" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="320" y1="135" x2="320" y2="90" stroke="#bbb" stroke-dasharray="3 3"/>
+  <line x1="336" y1="55" x2="450" y2="92" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="336" y1="150" x2="450" y2="108" stroke="#1a1a1a" marker-end="url(#ar)"/>
+  <line x1="488" y1="100" x2="550" y2="100" stroke="#1a1a1a" marker-end="url(#ar)"/>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; A single-gate (minimalRNN-style) gated cell. The gate output f&#8348; mixes the previous state h&#8348;&#8331;&#8321; with the candidate state z&#8348;.</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Figure 1 shows a single-gate (minimalRNN-style) cell whose hidden state update can be written $\mathbf{h}_\tau = \mathbf{f}_\tau \odot \mathbf{h}_{\tau-1} + (1-\mathbf{f}_\tau)\odot \mathbf{z}_\tau$, where $\mathbf{f}_\tau$ is the gate output. Under what condition on $\mathbf{f}_\tau$ is the previous memory passed on unchanged forever?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Explain why a plain (vanilla) RNN suffers from vanishing and exploding gradients when trained with backpropagation through time (BPTT).</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> An LSTM uses three gates and a separate cell state $\mathbf{c}_\tau$. Name the three gates and explain which attribute of the LSTM allows past information to flow across many time steps without its gradient vanishing.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li>If $\mathbf{f}_\tau = \mathbf{1}$ for every step, then $\mathbf{h}_\tau = \mathbf{h}_{\tau-1}$, so the state is copied unchanged at each step and the long-term memory is kept forever. (Symmetrically, $\mathbf{f}_\tau = \mathbf{0}$ forgets the past entirely and writes the candidate $\mathbf{z}_\tau$.)</li>
+    <li>BPTT unrolls the network in time and applies the chain rule across all time steps. The gradient through $T$ steps contains a product of $T$ Jacobian factors. If the relevant factors have magnitude consistently $<1$ the product shrinks toward zero (vanishing &mdash; the network cannot learn long-range dependencies); if consistently $>1$ it blows up (exploding). Repeated multiplication by the recurrent weight / activation derivative is the root cause.</li>
+    <li>The three gates are the <strong>forget gate</strong>, the <strong>input gate</strong>, and the <strong>output gate</strong>. The key attribute is the additive cell-state update: the cell state $\mathbf{c}_\tau = \mathbf{f}_\tau \odot \mathbf{c}_{\tau-1} + \mathbf{i}_\tau \odot \tilde{\mathbf{c}}_\tau$ updates the memory by addition rather than by repeated affine transformation. When the forget gate is near 1, the gradient can pass through the cell state almost unchanged (a near-identity path), so it neither vanishes nor explodes. The gates are learned, so the network decides per step how much to keep or overwrite.</li>
+  </ol>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 2</p>
+  <p class="q-topic">Variational Autoencoders and Generative Adversarial Networks</p>
+
+<div class="fig">
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="13">
+  <defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <text x="120" y="20" font-weight="bold">VAE</text>
+  <rect x="40"  y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="58" y="70">Encoder</text>
+  <rect x="190" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="206" y="70">Decoder</text>
+  <text x="20"  y="70">x</text><text x="140" y="70">z</text><text x="290" y="70">x&#8242;</text>
+  <line x1="30" y1="65" x2="38" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="120" y1="65" x2="186" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="270" y1="65" x2="288" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <text x="430" y="20" font-weight="bold">GAN</text>
+  <rect x="400" y="40" width="80" height="50" fill="#fff" stroke="#1a1a1a"/><text x="412" y="70">Generator</text>
+  <rect x="560" y="40" width="100" height="50" fill="#fff" stroke="#1a1a1a"/><text x="568" y="70">Discriminator</text>
+  <text x="380" y="70">z</text><text x="500" y="62">x&#8242;</text><text x="500" y="100">x</text><text x="672" y="70">d</text>
+  <line x1="390" y1="65" x2="398" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="480" y1="65" x2="558" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="510" y1="95" x2="558" y2="80" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+  <line x1="660" y1="65" x2="668" y2="65" stroke="#1a1a1a" marker-end="url(#ar2)"/>
+</svg>
+<div class="fig-cap">Figure 1 &ndash; Structure of a VAE (encoder &rarr; latent z &rarr; decoder) and a GAN (generator and discriminator).</div>
+</div>
+
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Figure 1 shows a VAE and a GAN. For each of the encoder, decoder, generator, and discriminator, state its input, its output, and its role.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> VAE training relies on the <em>reparameterization trick</em> $\mathbf{z} = \boldsymbol{\mu} + \boldsymbol{\sigma}\odot\boldsymbol{\epsilon}$ with $\boldsymbol{\epsilon}\sim\mathcal{N}(\mathbf{0},\mathbf{I})$. Why is this trick necessary?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; hard.</span> GAN samples are often sharper than VAE samples, yet GANs are harder to train. Briefly explain the cause of each, and propose one way to combine the two models that mitigates one of these issues.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Let data $x$ have dimension $D$ and latent code $z$ have dimension $d$:</p>
+  <table>
+    <tr><th>Network</th><th>Input</th><th>Output</th><th>Role</th></tr>
+    <tr><td>Encoder</td><td>data $x$</td><td>parameters of $q_\phi(z|x)$ (e.g. $\mu,\sigma$)</td><td>Map data to a distribution over latent codes so that $z$ can be sampled</td></tr>
+    <tr><td>Decoder</td><td>latent $z$</td><td>reconstruction $x'$</td><td>Reconstruct the input from the latent code</td></tr>
+    <tr><td>Generator</td><td>latent $z\sim p(z)$</td><td>fake sample $x'$</td><td>Generate samples in the domain of real data</td></tr>
+    <tr><td>Discriminator</td><td>real $x$ and fake $x'$</td><td>score $d$ (real vs fake)</td><td>Distinguish generated samples from real ones</td></tr>
+  </table>
+  <p><strong>2.</strong> Sampling $z$ from $q_\phi(z|x)$ is a stochastic operation, and you cannot backpropagate gradients through a random sampling node. The reparameterization trick moves the randomness into an external noise variable $\epsilon$ that does not depend on the parameters, leaving $\mu$ and $\sigma$ on deterministic, differentiable paths. Gradients then flow cleanly to the encoder weights.</p>
+  <p><strong>3.</strong> VAEs optimise a pixel-wise reconstruction loss, which averages over plausible outputs and produces blurry images; GANs use a learned discriminator as the loss, so the generator is pushed toward outputs that look individually realistic (sharper). GANs are hard to train because the generator/discriminator min&ndash;max game can be unstable (oscillation, mode collapse, vanishing gradient when $D$ is too strong). One combination: replace the VAE's pixel reconstruction loss with a feature/discriminator-based similarity (VAE-GAN), giving sharper reconstructions while keeping the VAE's stable encoder and structured latent space. (Other valid answers: adversarial autoencoders, CycleGAN for unpaired domain transfer.)</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 3</p>
+  <p class="q-topic">Convolutional Neural Networks</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> A convolutional layer takes an input of size $64\times64\times3$ and applies a regular convolution with a $5\times5$ kernel, stride $1$, no padding (VALID), producing $C_{out}=16$ output channels. What is the output spatial size, and how many weight parameters does the layer have (ignore biases)?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> What is the receptive field of a single $3\times3$ convolution kernel with dilation rate $2$? Why are dilated convolutions useful?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Depth-wise separable convolution replaces a regular convolution with a depth-wise step followed by a point-wise step. Explain the two steps.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> Consider a layer mapping $C_{in}=128$ input channels to $C_{out}=256$ output channels with a $3\times3$ receptive field. Compute the number of weights (ignore biases) for (a) a regular convolution and (b) a depth-wise separable convolution, and state the ratio.</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Output spatial size $= \lfloor (64 - 5)/1 \rfloor + 1 = 60$, i.e. $60\times60\times16$. Weights $= 5\times5\times3\times16 = 1200$.</p>
+  <p><strong>2.</strong> Dilation inserts gaps between kernel taps; a $3\times3$ kernel with dilation $2$ has effective size $d(k-1)+1 = 2(3-1)+1 = 5$, i.e. a $5\times5$ receptive field. It enlarges the receptive field <em>without</em> adding parameters or reducing resolution, useful as an alternative to pooling for dense prediction.</p>
+  <p><strong>3.</strong>
+    <ul>
+      <li><strong>Depth-wise:</strong> apply one separate $h\times w\times1$ filter to each input channel (handle $C_{in}$, ignore $C_{out}$). Output keeps $C_{in}$ channels.</li>
+      <li><strong>Point-wise:</strong> apply a $1\times1\times C_{in}\times C_{out}$ convolution to mix channels and produce $C_{out}$ outputs.</li>
+    </ul></p>
+  <p><strong>4.</strong>
+    <ul>
+      <li>(a) Regular: $3\times3\times128\times256 = 294{,}912$ weights.</li>
+      <li>(b) Depth-wise separable: depth-wise $3\times3\times128 = 1{,}152$ plus point-wise $1\times1\times128\times256 = 32{,}768$, total $33{,}920$ weights.</li>
+      <li>Ratio $\approx 33{,}920 / 294{,}912 \approx 0.115$, i.e. about $8.7\times$ fewer parameters.</li>
+    </ul></p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 4</p>
+  <p class="q-topic">Regularization Methods</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> State the bias&ndash;variance trade-off and explain why an over-parameterized network that fits the training set perfectly may still generalise poorly.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Explain the connection between regularization and the maximum a posteriori (MAP) principle.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Briefly explain the mechanism of three of: weight decay, dropout, data augmentation, batch normalization, transfer learning, label smoothing.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> A model reaches near-zero training loss but its validation loss has been rising for several epochs. What is happening, and which regularization technique directly addresses it?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Expected error decomposes into bias (error from an overly simple model) plus variance (sensitivity to the particular training sample) plus irreducible noise. Lowering one tends to raise the other. An over-parameterized network has very high capacity and can <em>memorize</em> the training data (even random labels), achieving low training error/low bias but high variance, so it generalises poorly unless regularized.</p>
+  <p><strong>2.</strong> MAP maximises the posterior $p(\theta|X)\propto p(X|\theta)\,p(\theta)$. Taking $-\log$, the objective is $-\log p(X|\theta) - \log p(\theta)$: the first term is the data loss and the second, $-\log p(\theta)$, is exactly the regularization term. A Gaussian prior on the weights gives L2 (weight decay); a Laplace prior gives L1.</p>
+  <p><strong>3.</strong> (any three)
+    <ul>
+      <li><strong>Weight decay:</strong> add a penalty $\lambda\lVert\theta\rVert^2$ to the loss, shrinking weights toward zero (prior that weights are small).</li>
+      <li><strong>Dropout:</strong> during training, randomly zero each neuron with probability $p$ (Bernoulli noise); at test time scale by $1-p$. Trains an ensemble of sub-networks and discourages co-adaptation.</li>
+      <li><strong>Data augmentation:</strong> apply label-preserving transforms (flip, crop, rotate, noise) so the model learns invariances and effectively sees more data.</li>
+      <li><strong>Batch normalization:</strong> normalise each layer's pre-activations to a regular range per mini-batch, then apply a learnable scale/shift; stabilises and regularises training.</li>
+      <li><strong>Transfer learning:</strong> reuse representations learned on a large source task to constrain/initialise the target model when target data are scarce.</li>
+      <li><strong>Label smoothing:</strong> replace hard one-hot targets with softened targets, discouraging over-confident predictions.</li>
+    </ul></p>
+  <p><strong>4.</strong> The model is overfitting: it keeps reducing training loss by memorizing, while validation loss worsens. <strong>Early stopping</strong> directly addresses it &mdash; stop training when the validation loss stops improving (not when the training loss is small). Weight decay, dropout, or augmentation also help.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 5</p>
+  <p class="q-topic">Neural Network Basics, Backpropagation, and Gradient Descent</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> A layer is written $h^{l+1} = f^l(h^l W^l + b^l)$. Explain geometrically how each of $W^l$, $b^l$, and $f^l$ transforms the representation $h^l$.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> Briefly explain forward propagation, backpropagation, and gradient descent.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Contrast full-batch gradient descent, mini-batch gradient descent, and stochastic gradient descent (SGD). Why is mini-batch usually preferred in practice?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Newton's method can converge in fewer iterations than gradient descent. Why is it rarely used to train large neural networks, and what cheaper alternatives capture some of its benefit?</p></div>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> $W^l$ applies a linear map (scaling + rotation/shear) to the coordinate system of $h^l$; $b^l$ applies a translation (shift); $f^l$ applies a nonlinearity (e.g. ReLU clamps negatives to zero), which lets stacked layers represent functions a single linear map cannot.</p>
+  <p><strong>2.</strong>
+    <ul>
+      <li><strong>Forward propagation:</strong> push the input through each layer in turn to produce outputs and compute the loss.</li>
+      <li><strong>Backpropagation:</strong> compute the gradient of the loss w.r.t. the outputs, then propagate it backwards layer by layer using the chain rule to get gradients for every parameter.</li>
+      <li><strong>Gradient descent:</strong> update $\theta_{t+1} = \theta_t - \alpha\nabla L$, moving parameters downhill with learning rate $\alpha$.</li>
+    </ul></p>
+  <p><strong>3.</strong> Full-batch uses the whole dataset per update (accurate gradient, but expensive/intractable for large data and few updates per epoch). SGD uses a single example per update (very noisy, cheap). Mini-batch uses a small batch: it balances gradient-estimate quality and computational cost, gives many updates per epoch, and maps efficiently onto GPU parallelism, so it is the practical default.</p>
+  <p><strong>4.</strong> Newton's method needs the Hessian (and its inverse): for $n$ parameters that is $O(n^2)$ storage and roughly $O(n^3)$ to invert, which is infeasible for millions of parameters. First-order methods that approximate curvature cheaply &mdash; momentum, and adaptive methods like RMSProp/Adam &mdash; capture much of the benefit at $O(n)$ cost.</p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 6</p>
+  <p class="q-topic">Transformers and Graph Neural Networks</p>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; easy.</span> In one or two sentences, how does self-attention let a Transformer access information from any position in a sequence without a recurrent hidden state, and why does this make it more parallelisable than an RNN?</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> In the Query/Key/Value formulation, what role does each of $Q$, $K$, and $V$ play? Write the scaled dot-product attention equation and say why the scaling factor is used.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; average.</span> Why do plain CNNs and RNNs struggle with graph-structured data? Describe the two operations of a message-passing GNN layer.</p></div>
+  <div class="subquestion"><p><span class="difficulty">Difficulty &ndash; challenging.</span> Using Figure 2, run one message-passing step with <em>mean aggregation over neighbours</em> and an identity update (no learned weights). Compute the updated feature of every node.</p></div>
+
+<div class="fig">
+<svg viewBox="0 0 420 230" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif" font-size="14">
+  <line x1="80" y1="60" x2="210" y2="40" stroke="#1a1a1a"/>
+  <line x1="80" y1="60" x2="120" y2="180" stroke="#1a1a1a"/>
+  <line x1="210" y1="40" x2="320" y2="120" stroke="#1a1a1a"/>
+  <line x1="210" y1="40" x2="120" y2="180" stroke="#1a1a1a"/>
+  <line x1="320" y1="120" x2="120" y2="180" stroke="#1a1a1a"/>
+  <g>
+    <circle cx="80"  cy="60"  r="24" fill="#fff" stroke="#1a1a1a"/><text x="73" y="58">A</text><text x="71" y="74" font-size="11" fill="#666">2</text>
+    <circle cx="210" cy="40"  r="24" fill="#fff" stroke="#1a1a1a"/><text x="203" y="38">B</text><text x="201" y="54" font-size="11" fill="#666">4</text>
+    <circle cx="320" cy="120" r="24" fill="#fff" stroke="#1a1a1a"/><text x="313" y="118">C</text><text x="311" y="134" font-size="11" fill="#666">6</text>
+    <circle cx="120" cy="180" r="24" fill="#fff" stroke="#1a1a1a"/><text x="113" y="178">D</text><text x="111" y="194" font-size="11" fill="#666">8</text>
+  </g>
+</svg>
+<div class="fig-cap">Figure 2 &ndash; A 4-node graph. Edges: (A,B), (A,D), (B,C), (B,D), (C,D). Initial node features (in grey): h&#8320; = A:2, B:4, C:6, D:8.</div>
+</div>
+
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <p><strong>1.</strong> Each position computes attention weights directly against every other position in a single matrix operation, so any token can read from any other token in one step instead of relaying information through a chain of hidden states. Because there is no sequential dependency on a previous hidden state, all positions are processed simultaneously, which is GPU-friendly and trains faster.</p>
+  <p><strong>2.</strong> The <strong>query</strong> is the current element asking "what is relevant to me?"; the <strong>keys</strong> are labels each element exposes so relevance can be scored; the <strong>values</strong> are the content that gets mixed in proportion to the scores. The equation is
+  $$\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V.$$
+  Dividing by $\sqrt{d_k}$ keeps the dot-product scores from growing with dimension, which would otherwise push softmax into saturated regions with tiny gradients.</p>
+  <p><strong>3.</strong> Graph nodes have variable numbers of neighbours and no canonical ordering, so a fixed CNN kernel or a sequential RNN chain does not fit; cycles also make a recurrence ill-defined. A message-passing layer does: (i) <strong>Aggregate</strong> &mdash; combine neighbour features with a permutation-invariant function (sum/mean/max): $m_v = \mathrm{Agg}(\{h_u : u\in N(v)\})$; (ii) <strong>Update</strong> &mdash; a learnable layer combines the node's own state with the aggregated message: $h_v' = \mathrm{Update}(h_v, m_v)$.</p>
+  <p><strong>4.</strong> Neighbour lists: $N(A)=\{B,D\}$, $N(B)=\{A,C,D\}$, $N(C)=\{B,D\}$, $N(D)=\{A,B,C\}$.
+    <ul>
+      <li>$h_A' = \tfrac{4+8}{2} = 6.0$</li>
+      <li>$h_B' = \tfrac{2+6+8}{3} = 5.33$</li>
+      <li>$h_C' = \tfrac{4+8}{2} = 6.0$</li>
+      <li>$h_D' = \tfrac{2+4+6}{3} = 4.0$</li>
+    </ul></p>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 7</p>
+  <p class="q-topic">Coding Question</p>
+  <p>A PyTorch training loop for an image classifier (FashionMNIST, $28\times28$ grayscale, 10 classes) is shown below. It contains <strong>3 bugs</strong>. Find and correct them.</p>
+<pre>class Net(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.conv1 = nn.Conv2d(1, 16, kernel_size=3, stride=2, padding=1)
+        self.conv2 = nn.Conv2d(16, 32, kernel_size=3, stride=2, padding=1)
+        self.fc    = nn.Linear(32 * 14 * 14, 10)      #  ?
+
+    def forward(self, x):                              # x: (B, 1, 28, 28)
+        x = F.relu(self.conv1(x))                      # -> (B, 16, 14, 14)
+        x = F.relu(self.conv2(x))                      # -> (B, 32, 7, 7)
+        x = x.view(x.size(0), -1)
+        x = F.softmax(self.fc(x), dim=1)               #  ?
+        return x
+
+model     = Net().to(device)
+criterion = nn.CrossEntropyLoss()
+optimizer = optim.Adam(model.parameters(), lr=1e-3)
+
+for epoch in range(10):
+    model.train()
+    for images, labels in train_loader:               # labels: integer class ids
+        images, labels = images.to(device), labels.to(device)
+        outputs = model(images)
+        loss = criterion(outputs, labels)
+        loss.backward()
+        optimizer.step()                               #  ?</pre>
+  <details><summary>Sample Answer</summary><div class="answer-body">
+
+  <ol>
+    <li><strong><code>self.fc</code> input size is wrong.</strong> After two stride-2 convolutions the feature map is $7\times7$, not $14\times14$. It should be <code>nn.Linear(32 * 7 * 7, 10)</code>. (As written the <code>view</code> output would not match the linear layer and the forward pass throws a shape error.)</li>
+    <li><strong>Softmax before <code>CrossEntropyLoss</code>.</strong> <code>nn.CrossEntropyLoss</code> already applies log-softmax internally and expects raw logits. Applying <code>F.softmax</code> first means the loss is computed on probabilities (a "double softmax"), which shrinks gradients and hurts training. Return the logits: <code>x = self.fc(x)</code>.</li>
+    <li><strong>Missing <code>optimizer.zero_grad()</code>.</strong> Gradients accumulate across iterations in PyTorch, so without zeroing them each step the updates are wrong. Add <code>optimizer.zero_grad()</code> before <code>loss.backward()</code> (or right after <code>optimizer.step()</code>).</li>
+  </ol>
+  <p>Corrected loop body:</p>
+  <pre>optimizer.zero_grad()
+outputs = model(images)        # logits
+loss = criterion(outputs, labels)
+loss.backward()
+optimizer.step()</pre>
+  </div></details>
+</div>
+<hr>
+<div class="question">
+  <p class="q-number">Question 8</p>
+  <p class="q-topic">Feedback (not part of the final exam)</p>
+  <p>This question will not appear in the final exam. Please provide any feedback on the practice test or suggestions for the final exam.</p>
+</div>
+</body>
+</html>
